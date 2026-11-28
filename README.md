@@ -17,5 +17,3 @@ You can download the playable demo [here](https://github.com/lucscout/gds-6-godo
   - [UI_Click](https://freesound.org/people/el_boss/sounds/628638/) by el_boss
   - [Break_Block](https://freesound.org/people/kevinkace/sounds/66777/) by kevinkace
   - [Jump](https://freesound.org/people/D001447733/sounds/464607/) by D001447733
-
-Developed by [Lucas Coutinho](https://lucascoutinho.dev) ❤️.
