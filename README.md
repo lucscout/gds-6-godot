@@ -3,7 +3,7 @@ Simple Minecraft clone developed in Godot 4 with C#, following [LegionGames' tut
 
 ![Project Gif](game-gif-compress.gif)
 
-If you'd like to know more about the project check its [page on my website](https://lucascoutinho.dev/projects/gds6).
+If you'd like to know more about the project check its [page on my website](https://lucascoutinho.dev/gh/projects/gds6).
 
 ## Download
 You can download the playable demo [here](https://github.com/lucscout/gds-6-godot/releases).
